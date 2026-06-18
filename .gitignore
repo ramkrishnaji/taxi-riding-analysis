@@ -1,0 +1,16 @@
+# System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary/Backup Files
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Power BI / Excel Temp Files
+*.~*
+~$*
+*.pbit.tmp
